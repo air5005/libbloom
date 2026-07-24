@@ -1,0 +1,20 @@
+option(
+  'tests',
+  type: 'boolean',
+  value: true,
+  description: 'Build the cmocka unit test suite',
+)
+
+option(
+  'examples',
+  type: 'boolean',
+  value: true,
+  description: 'Build examples',
+)
+
+option(
+  'benchmarks',
+  type: 'boolean',
+  value: true,
+  description: 'Build microbenchmarks',
+)

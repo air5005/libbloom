@@ -1,0 +1,11 @@
+.git
+.gitignore
+build/
+build-*/
+*.gcda
+*.gcno
+*.gcov
+*.o
+*.a
+*.so
+*.so.*
